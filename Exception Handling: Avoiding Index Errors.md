@@ -20,6 +20,8 @@ except IndexError:
 ```
 
 ## Output
+<img width="672" height="57" alt="Screenshot 2026-12-20 165743" src="https://github.com/user-attachments/assets/2075baed-ea70-4618-9432-399621863cc6" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
