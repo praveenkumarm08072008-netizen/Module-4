@@ -23,6 +23,8 @@ print("Number of lines not starting with 'T':", count)
 ```
 
 ## Output
+<img width="423" height="57" alt="Screenshot 2026-12-20 165800" src="https://github.com/user-attachments/assets/ec1dc33c-7c26-4b3f-af53-1eed331917f5" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
