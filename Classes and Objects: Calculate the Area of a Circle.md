@@ -24,5 +24,8 @@ obj.mech(r)
 
 ## Output
 
+<img width="685" height="86" alt="Screenshot 2026-12-20 165657" src="https://github.com/user-attachments/assets/ae241d63-7d8a-4e59-84a7-b9d378bd8737" />
+
+
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
