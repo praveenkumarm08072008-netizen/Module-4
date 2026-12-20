@@ -40,7 +40,9 @@ print("Sorted by Values:", sort_values)
 ```
 
 ## Sample Output
+<img width="670" height="127" alt="Screenshot 2026-12-20 165733" src="https://github.com/user-attachments/assets/ecd66fb5-1e48-436c-9dee-b9d54338e16a" />
+
 
 ## Result
-Thus,the given program executed Successfully. 
+Thus,the given program is executed Successfully. 
 
