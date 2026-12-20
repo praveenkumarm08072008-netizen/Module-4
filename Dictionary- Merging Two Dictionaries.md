@@ -20,6 +20,8 @@ merge()
 ```
 
 ## Output
+<img width="688" height="76" alt="Screenshot 2026-12-20 165717" src="https://github.com/user-attachments/assets/f243e4c1-1aa1-410c-9369-e530fa5b1682" />
+
 
 ## Result
-Thus,the given program executed Succcessfully.
+Thus,the given program is executed Successfully.
