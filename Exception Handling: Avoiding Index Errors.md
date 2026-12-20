@@ -22,4 +22,4 @@ except IndexError:
 ## Output
 
 ## Result
-Thus,the given program executes Successfully.
+Thus,the given program executed Successfully.
